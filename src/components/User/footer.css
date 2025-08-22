@@ -1,0 +1,211 @@
+/* Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+/* Ensure body and html take up full height */
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Page container to allow sticky footer */
+#root, .app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Main content area */
+main {
+    flex: 1; /* This allows the main content (login page) to take up the available space */
+}
+
+/* Animated Gradient Background (Login Section) */
+.img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #231414, #0c0c0c, #0b6091, #090909); /* Initial gradient */
+    background-size: 400% 400%;
+    animation: gradientAnimation 10s ease infinite; /* Apply animation */
+    min-height: 100vh; /* Ensures the gradient covers the entire viewport */
+}
+
+/* Keyframes for gradient animation */
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    border-radius: 8px;
+    padding: 40px 30px;
+    box-shadow: 0 4px 8px rgba(136, 9, 9, 0.1);
+    text-align: center;
+}
+
+.wrapper h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #18f22a;
+    margin-bottom: 20px;
+}
+
+.wrapper .input-box {
+    position: relative;
+    width: 100%;
+    margin: 15px 0;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 14px 20px;
+    background: #f4f6f8;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #a8a8a8;
+}
+
+.input-box input::placeholder {
+    color: #888;
+}
+
+.input-box input:focus {
+    border-color: #1877f2;
+    outline: none;
+}
+
+.wrapper .btn {
+    width: 100%;
+    padding: 14px;
+    background: #1877f2;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.wrapper .btn:hover {
+    background: #165eab;
+}
+
+.wrapper .register-link {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.register-link p a {
+    color: rgb(255, 252, 252); /* Change to red */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link p a:hover {
+    text-decoration: underline;
+    color: aliceblue;
+}
+
+.wrapper .error-message {
+    color: red;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Home Button Styling */
+.home-button {
+    text-align: left;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.home-link {
+    font-size: 16px;
+    font-weight: bold;
+    color: #fcfdff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.home-link i {
+    margin-right: 10px; /* Space between the icon and text */
+}
+
+.home-link:hover {
+    text-decoration: underline;
+    color: #165eab;
+}
+
+/* Footer Styling */
+.footer {
+    background-color: #222; /* Darker background */
+    color: #fff;
+    padding: 40px 20px;
+    text-align: left; /* Aligns content to the left */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: auto; /* Ensures footer stays at the bottom */
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #b5b5b5; /* Logo color */
+}
+
+.footer-logo .fa-apple {
+    margin-left: 10px; /* Spacing between text and icon */
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-links a {
+    color: #b5b5b5;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.footer-links a:hover {
+    color: #ffcc00; /* Highlight on hover */
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #b5b5b5;
+}

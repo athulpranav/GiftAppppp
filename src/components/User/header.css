@@ -1,0 +1,150 @@
+body {
+    font-family: 'San Francisco', Helvetica, Arial, sans-serif;
+}
+
+.i-index {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222; /* Flipkart-like background */
+    color: #fff; /* White text for contrast */
+    width: 100%;
+    height: 80px; /* Adjusted height */
+    padding: 0 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Light shadow for depth */
+}
+
+.i-logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    color: #fff;
+}
+
+.i-logo h2 {
+    margin: 0;
+    font-weight: bold;
+}
+
+.i-logo i {
+    font-size: 28px;
+    margin-left: 5px;
+}
+
+.input-boxs {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    position: relative;
+    max-width: 400px; /* Set a maximum width for the search bar */
+}
+
+.input-boxs input {
+    width: 100%;
+    padding: 10px 12px; /* Reduced padding */
+    font-size: 14px; /* Smaller font size */
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    background-color: #fff;
+    color: #333;
+}
+
+.search-icon {
+    position: absolute;
+    right: 15px;
+    font-size: 18px;
+    color: #888;
+}
+
+.select-option {
+    padding: 9px 9px; /* Adjusted padding */
+    font-size: 14px; /* Same font size as search */
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    background-color: #fff;
+    margin-left: 10px;
+    max-width: 200px; /* Set a maximum width for consistency */
+}
+
+.i-links {
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+}
+
+.i-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+}
+
+.i-links a:hover {
+    color: #ffcc00; /* Hover effect like Flipkart */
+}
+
+.i-links span {
+    background-color: #ffcc00; /* Cart count background color */
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 50%;
+    font-size: 14px;
+    position: relative;
+    top: -5px;
+}
+
+/* Media Queries for smaller screens */
+@media only screen and (max-width: 1070px) {
+    .i-index {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 20px;
+    }
+
+    .i-logo {
+        margin-bottom: 10px;
+    }
+
+    .input-boxs input {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    .select-option {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    .i-links {
+        margin-top: 10px;
+        justify-content: space-around;
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .i-index {
+        padding: 10px 15px;
+        box-shadow: none;
+    }
+
+    .input-boxs input {
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+
+    .select-option {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .i-links {
+        font-size: 16px;
+        column-gap: 10px;
+    }
+
+    .i-logo h2 {
+        font-size: 1.5rem;
+    }
+}
