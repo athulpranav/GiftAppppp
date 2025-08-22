@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/GiftAppppp/static/css/main.e5b7b88c.css",
-    "main.js": "/GiftAppppp/static/js/main.1ac9c4c1.js",
-    "static/js/453.64512fd7.chunk.js": "/GiftAppppp/static/js/453.64512fd7.chunk.js",
+    "main.css": "/GiftAppppp/static/css/main.ae4249e0.css",
+    "main.js": "/GiftAppppp/static/js/main.a303d46c.js",
+    "static/js/453.183908db.chunk.js": "/GiftAppppp/static/js/453.183908db.chunk.js",
     "index.html": "/GiftAppppp/index.html",
-    "main.e5b7b88c.css.map": "/GiftAppppp/static/css/main.e5b7b88c.css.map",
-    "main.1ac9c4c1.js.map": "/GiftAppppp/static/js/main.1ac9c4c1.js.map",
-    "453.64512fd7.chunk.js.map": "/GiftAppppp/static/js/453.64512fd7.chunk.js.map"
+    "main.ae4249e0.css.map": "/GiftAppppp/static/css/main.ae4249e0.css.map",
+    "main.a303d46c.js.map": "/GiftAppppp/static/js/main.a303d46c.js.map",
+    "453.183908db.chunk.js.map": "/GiftAppppp/static/js/453.183908db.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e5b7b88c.css",
-    "static/js/main.1ac9c4c1.js"
+    "static/css/main.ae4249e0.css",
+    "static/js/main.a303d46c.js"
   ]
 }
